@@ -1,0 +1,58 @@
+body {
+  isolation: isolate;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--bg);
+  background-image: linear-gradient(rgb(11 17 32 / 76%), rgb(11 17 32 / 76%)), url("./network-background.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+header {
+  background: rgb(11 17 32 / 94%);
+}
+
+main > section,
+#contact,
+#interests {
+  background: rgb(17 28 46 / 62%);
+}
+
+main > section.hero {
+  background: rgb(11 17 32 / 34%);
+}
+
+.card {
+  background: rgb(22 35 56 / 83%);
+}
+
+.project-detail {
+  background: rgb(17 28 46 / 74%);
+  margin-block: 1rem;
+  padding-inline: clamp(1rem, 4vw, 2.5rem);
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+}
+
+footer {
+  background: rgb(11 17 32 / 84%);
+}
+
+@media (min-width: 49rem) {
+  header {
+    backdrop-filter: blur(5px);
+  }
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+}

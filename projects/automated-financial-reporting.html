@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automated Financial Reporting Pipeline | Tatenda Mcgregor Mbinda</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+    :root {
+      color-scheme: dark;
+      --bg: #0B1120;
+      --surface: #111C2E;
+      --card: #162338;
+      --accent: #14B8A6;
+      --blue: #38BDF8;
+      --ink: #F8FAFC;
+      --muted: #94A3B8;
+      --line: #637693;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.6 var(--body-font); }
+    a { color: var(--accent); text-underline-offset: .25em; }
+    a:hover { color: var(--blue); }
+    :focus-visible { outline: 2px solid var(--blue); outline-offset: 5px; }
+    .wrap { width: min(70rem, calc(100% - 2.5rem)); margin-inline: auto; }
+    .skip { position: absolute; top: .7rem; left: 1rem; translate: 0 -200%; z-index: 1; background: var(--bg); padding: .5rem 1rem; }
+    .skip:focus { translate: 0; }
+    header { border-bottom: 1px solid var(--line); }
+    .bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem 1.25rem; padding-block: .75rem; }
+    .brand { font: 700 .95rem/1.2 var(--display); letter-spacing: .08em; }
+    nav ul { display: flex; flex-wrap: wrap; gap: .4rem 1.35rem; padding: 0; margin: 0; list-style: none; }
+    nav a, .brand, .button { text-decoration: none; }
+    nav a { color: var(--muted); font-size: .875rem; font-weight: 500; }
+    .hero { background: var(--surface); }
+    .hero-inner { padding-block: clamp(2.75rem, 6.5vw, 5rem); }
+    .eyebrow { color: var(--accent); font: 600 .875rem/1.45 var(--display); letter-spacing: .055em; text-transform: uppercase; }
+    h1, h2, h3, h4 { margin: 0; font-family: var(--display); font-weight: 700; line-height: 1.2; text-wrap: balance; }
+    h1 { font-size: clamp(2.15rem, 5.5vw, 4.25rem); max-width: 17ch; line-height: 1.08; letter-spacing: -.035em; overflow-wrap: anywhere; }
+    h2 { font-size: clamp(1.65rem, 3.25vw, 2.4rem); letter-spacing: -.025em; margin-bottom: 1.15rem; }
+    h3, h4 { font-size: 1.125rem; }
+    p { color: var(--muted); margin-block: .7rem 0; }
+    .lead { font-size: clamp(1.05rem, 1.8vw, 1.25rem); max-width: 42rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.65rem; }
+    .button { display: inline-block; border: 1px solid var(--line); border-radius: .45rem; padding: .5rem .9rem; font-weight: 600; }
+    .primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+    .primary:hover { background: var(--blue); color: var(--bg); }
+    main > section + section { border-top: 1px solid var(--line); }
+    .section { padding-block: clamp(2.25rem, 4.75vw, 3.75rem); }
+    .about { display: grid; grid-template-columns: minmax(10rem, 17rem) 1fr; align-items: center; gap: clamp(1.4rem, 5vw, 4rem); }
+    .portrait { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: clamp(1.1rem, 3vw, 1.65rem); }
+    .project { border-top: 2px solid var(--accent); }
+    .project .eyebrow { margin: 0 0 .75rem; }
+    .timeline { list-style: none; margin: 0; padding-left: 1.4rem; border-left: 1px solid var(--line); }
+    .timeline li { position: relative; padding-bottom: 1.65rem; }
+    .timeline li:last-child { padding-bottom: 0; }
+    .timeline li::before { content: ""; position: absolute; left: calc(-1.4rem - 4px); top: .45rem; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
+    .meta { color: var(--blue); font-size: .9rem; }
+    .credentials { margin: .75rem 0 0; padding-left: 1.25rem; color: var(--muted); }
+    .credentials li + li { margin-top: .45rem; }
+    footer { border-top: 1px solid var(--line); padding-block: 1rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .75rem; }
+    @media (max-width: 48rem) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 35rem) {
+      .grid, .grid.two, .about { grid-template-columns: 1fr; }
+      .portrait { max-width: 13rem; justify-self: center; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    :root {
+      --nav-offset: 8rem;
+      --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+      --body-font: "Inter", "Segoe UI", system-ui, sans-serif;
+    }
+    html { scroll-padding-top: var(--nav-offset); }
+    .skip { position: fixed; z-index: 3; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: var(--surface);
+    }
+    .brand {
+      border: 1px solid var(--line);
+      border-radius: .45rem;
+      padding: .5rem .6rem;
+    }
+    nav a { display: inline-block; padding-block: .3rem; }
+    #primary-nav a { position: relative; border-radius: .3rem; }
+    #primary-nav a::after {
+      content: "";
+      position: absolute;
+      inset: auto .1rem 0;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--accent);
+      opacity: 0;
+      transform: scaleX(.35);
+    }
+    #primary-nav a[aria-current="location"] { color: var(--accent); }
+    #primary-nav a[aria-current="location"]::after { opacity: 1; transform: scaleX(1); }
+    @media (prefers-reduced-motion: no-preference) {
+      #primary-nav a { transition: color .2s ease, background-color .2s ease; }
+      #primary-nav a::after { transition: opacity .2s ease, transform .2s ease; }
+    }
+    .hero h1 span { display: block; color: var(--accent); }
+    .hero .lead { max-width: 36rem; }
+    .section h2::before {
+      content: "";
+      display: block;
+      width: 2.4rem;
+      height: 2px;
+      margin-bottom: .8rem;
+      background: var(--accent);
+    }
+    .card {
+      transition: border-color .2s ease;
+    }
+    .card:hover { border-color: var(--blue); }
+    #contact { background: var(--surface); }
+    .reveal { transition: opacity .65s ease, transform .65s ease; }
+    .reveal.pending { opacity: 0; transform: translateY(1rem); }
+    .reveal.pending:focus-within, section:target .reveal.pending { opacity: 1; transform: none; }
+    @media (max-width: 48rem) {
+      nav ul { column-gap: .85rem; }
+    }
+    @media (max-width: 35rem) {
+      .bar { display: block; padding-block: .65rem; }
+      .brand { display: inline-block; margin-bottom: .4rem; }
+      nav ul { row-gap: 0; }
+      .wrap { width: calc(100% - 2rem); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .card { transition: none; }
+      .reveal.pending { opacity: 1; transform: none; }
+    }
+  
+#projects [hidden] { display: none; }
+.project-filters, .tech-badges { display: flex; flex-wrap: wrap; gap: .5rem; }
+.project-filters button { font: inherit; background: var(--surface); color: var(--ink); cursor: pointer; }
+.project-filters button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+.project-group { margin-top: 1.65rem; }
+.project-group > h3 { font-size: clamp(1.25rem, 2vw, 1.4rem); margin-bottom: .85rem; }
+.project-card { display: flex; flex-direction: column; align-items: flex-start; transition: transform .2s ease, border-color .2s ease; }
+.project-card:hover { transform: translateY(-3px); }
+.project-card h4 { margin-top: .7rem; overflow-wrap: anywhere; }
+.project-icon { display: inline-grid; padding: .55rem; color: var(--accent); background: var(--surface); border-radius: .55rem; }
+.project-icon svg { width: 1.4rem; height: 1.4rem; }
+.tech-badges { padding: 0; margin: .85rem 0 1rem; list-style: none; }
+.tech-badges li { background: var(--surface); border: 1px solid var(--line); border-radius: 1rem; padding: .15rem .6rem; color: var(--muted); font-size: .875rem; line-height: 1.4; }
+.project-card .button { margin-top: auto; }
+.project-detail { max-width: 52rem; }
+.project-detail h1 { max-width: 26ch; font-size: clamp(1.95rem, 4.75vw, 3.35rem); overflow-wrap: anywhere; }
+.project-detail h2 { font-size: clamp(1.25rem, 2.6vw, 1.5rem); margin-bottom: .35rem; }
+.project-detail h2::before { display: none; }
+.project-detail section { margin-top: 1.5rem; }
+@media (prefers-reduced-motion: reduce) {
+  .project-card { transition: none; }
+  .project-card:hover { transform: none; }
+}
+
+    .menu-toggle { display: none; }
+    @media (max-width: 35rem) {
+      .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .35rem .75rem; align-items: center; }
+      .brand { justify-self: start; margin-bottom: 0; }
+      .bar nav { grid-column: 1 / -1; min-width: 0; }
+      .bar nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .15rem .75rem; }
+      .bar nav a { display: block; min-height: 44px; padding: .65rem .35rem; overflow-wrap: anywhere; }
+      .menu-toggle:not([hidden]) {
+        display: inline-flex; align-items: center; gap: .45rem; min-height: 44px;
+        background: var(--card); color: var(--ink); font: inherit; font-weight: 600; cursor: pointer;
+      }
+      .menu-toggle:not([hidden]) + nav {
+        position: absolute;
+        inset: 100% 0 auto;
+        max-height: calc(100dvh - 5rem);
+        overflow: auto;
+        padding: .55rem 1rem .85rem;
+        border-bottom: 1px solid var(--line);
+        background: var(--surface);
+      }
+      .menu-toggle[aria-expanded="true"] { border-color: var(--accent); }
+      .menu-toggle .icon-close { display: none; }
+      .menu-toggle[aria-expanded="true"] .icon-menu { display: none; }
+      .menu-toggle[aria-expanded="true"] .icon-close { display: inline; }
+      #primary-nav a[aria-current="location"] { background: var(--card); }
+      #primary-nav a::after { inset-inline: .35rem; }
+      .menu-toggle[aria-expanded="false"] + nav { display: none; }
+      .hero .button, .resume-button, .project-card .button, .project-detail .button {
+        min-height: 44px; display: inline-flex; align-items: center;
+      }
+    }
+</style>
+  <link rel="stylesheet" href="../network-theme.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../index.html#top" aria-label="Tatenda Mcgregor Mbinda, home">TMM</a>
+      <button class="button menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="true" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path class="icon-menu" d="M4 6h16M4 12h16M4 18h16"/><path class="icon-close" d="m6 6 12 12M18 6 6 18"/></svg>Menu</button>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#projects" aria-current="location">Projects</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#education">Education</a></li>
+          <li><a href="../index.html#interests">Interests</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="wrap section project-detail">
+      <a class="button" href="../index.html#projects">Back to Projects</a>
+      <p class="eyebrow">Academic Projects</p>
+      <h1>Automated Financial Reporting Pipeline</h1>
+      <section><h2>Project Overview</h2><p>Built an automated workflow that generates professional financial reports and distributes them through email twice daily without manual intervention. The project demonstrates how AI agents can transform manual business activities into repeatable automated processes.</p></section>
+      <section><h2>Business Problem</h2><p>Recurring financial reporting and email distribution required manual work.</p></section>
+      <section><h2>Objectives</h2><p>Automate report generation and email delivery on a twice-daily schedule.</p></section>
+      
+      <section><h2>Technologies Used</h2><ul class="tech-badges" aria-label="Technologies"><li>AI Agents</li><li>PowerShell</li><li>PowerPoint</li><li>Task Scheduling</li><li>Workflow Automation</li></ul></section>
+      <section><h2>Outcomes and Lessons Learned</h2><p>The workflow generated and distributed financial reports without manual intervention.</p></section>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap"><p>© <span id="year">2026</span> Tatenda Mcgregor Mbinda</p><div class="footer-links"><a href="https://github.com/tmmbinda">GitHub</a><a href="https://linkedin.com/in/tmmbinda">LinkedIn</a><a href="#top">Back to top</a></div></div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();
+    const phoneMenu = document.querySelector('.menu-toggle');
+    const phoneNav = document.getElementById('primary-nav');
+    const phoneWidth = window.matchMedia('(max-width: 35rem)');
+
+    function setMenuExpanded(expanded) {
+      phoneMenu.setAttribute('aria-expanded', String(expanded));
+    }
+
+    function updatePhoneMenu() {
+      phoneMenu.hidden = !phoneWidth.matches;
+      setMenuExpanded(!phoneWidth.matches);
+    }
+
+    phoneMenu.addEventListener('click', () => setMenuExpanded(phoneMenu.getAttribute('aria-expanded') !== 'true'));
+    phoneNav.addEventListener('click', event => {
+      if (!phoneWidth.matches || !event.target.closest('a')) return;
+      setMenuExpanded(false);
+      phoneMenu.focus({ preventScroll: true });
+    });
+    phoneMenu.closest('header').addEventListener('keydown', event => {
+      if (event.key !== 'Escape' || !phoneWidth.matches || phoneMenu.getAttribute('aria-expanded') !== 'true') return;
+      setMenuExpanded(false);
+      phoneMenu.focus();
+    });
+    phoneWidth.addEventListener('change', updatePhoneMenu);
+    updatePhoneMenu();
+  </script>
+</body>
+</html>
