@@ -10,8 +10,9 @@ header .bar .brand { flex: none; }
 .hero .hero-intro .hero-title { margin-top: .55rem; }
 .hero .hero-intro .lead { margin-top: .8rem; }
 .technology-strip ul { grid-template-columns: repeat(11, minmax(0, 1fr)); padding-bottom: .35rem; }
-.tech-wordmark { font-family: var(--display); font-weight: 700; color: var(--cyan-ink); }
-.tech-wordmark-warm { color: #ffad5c; }
+.tech-brand-logo { display: block; width: min(100%, 106px); height: auto; }
+.tech-brand-icon { display: block; width: 21px; height: 25px; object-fit: contain; }
+.tech-brand-label { margin-left: .35rem; font: 700 .9rem/1 var(--display); color: var(--ink); }
 .tech-context { margin: 0 auto .7rem; text-align: center; font-size: .85rem; }
 .achievement-strip h2 { margin-bottom: .8rem; }
 .feature-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
