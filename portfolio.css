@@ -9,8 +9,8 @@
 header .bar .brand { flex: none; }
 .hero .hero-intro .hero-title { margin-top: .55rem; }
 .hero .hero-intro .lead { margin-top: .8rem; }
-.technology-strip ul { grid-template-columns: repeat(11, minmax(0, 1fr)); padding-bottom: .35rem; }
-.tech-brand-logo { display: block; width: min(100%, 106px); height: auto; }
+
+.tech-brand-logo { display: block; width: 106px; height: auto; }
 .tech-brand-icon { display: block; width: 21px; height: 25px; object-fit: contain; }
 .tech-brand-label { margin-left: .35rem; font: 700 .9rem/1 var(--display); color: var(--ink); }
 .tech-context { margin: 0 auto .7rem; text-align: center; font-size: .85rem; }
@@ -36,6 +36,10 @@ header .bar .brand { flex: none; }
 .more-projects[open] summary { margin-bottom: .75rem; }
 .certification-tile { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); }
 .certification-tile:hover { color: var(--ink); }
+.certification-badge { display: block; width: 6rem; height: 6rem; object-fit: contain; margin-bottom: .85rem; }
+.certification-tile .certification-status { color: #7ee8bf; font-weight: 700; }
+.certification-tile .certification-dates { font-size: .9rem; }
+
 .certification-tile span { margin-top: auto; padding-top: .8rem; text-decoration: underline; color: var(--cyan-ink); }
 #education { margin-top: 1.25rem; }
 #about .about { grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); }
@@ -52,12 +56,12 @@ header .bar .brand { flex: none; }
 footer .footer-links { row-gap: .6rem; }
 @media (max-width: 76rem) {
   .header-resume { margin-left: auto; }
-  .technology-strip ul { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .technology-strip li:nth-child(n) { border-left: 0; }
+
+
 }
 @media (max-width: 64rem) {
   .feature-grid, .expertise-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .technology-strip ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
 }
 @media (max-width: 48rem) {
   .hero h1 { font-size: clamp(2rem, 5.5vw, 3.4rem); }
@@ -67,8 +71,54 @@ footer .footer-links { row-gap: .6rem; }
   .header-resume { display: none; }
   .mobile-resume { display: block; }
   .feature-grid, .expertise-grid, #about .about { grid-template-columns: minmax(0, 1fr); }
-  .technology-strip ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
   #about .portrait { max-width: 13rem; }
 }
 
 .project-card .card-classification { margin-bottom: -.4rem; }
+
+/* Shared site chrome and standalone technology marks. */
+header { background: #071322f7; }
+header .bar { width: min(86rem, calc(100% - 5.5rem)); min-height: 4.25rem; gap: .5rem 1rem; }
+header .bar .brand { display: flex; align-items: center; gap: .65rem; min-width: 0; padding: 0; border: 0; color: var(--ink); font-size: 1rem; letter-spacing: -.025em; }
+.bar .brand small { display: block; margin-top: .15rem; color: var(--muted); font: 400 .78rem/1.3 var(--body-font); letter-spacing: 0; }
+.brand svg, .header-socials svg { flex: none; width: 1.65rem; height: 1.65rem; color: var(--accent); }
+#primary-nav ul { column-gap: .9rem; }
+#primary-nav a { color: var(--ink); }
+#primary-nav a[aria-current] { color: var(--blue); }
+.header-socials { display: flex; gap: .6rem; }
+.header-socials a { display: grid; place-items: center; min-width: 2rem; min-height: 2rem; }
+.header-socials svg { width: 1.2rem; height: 1.2rem; }
+
+.technology-strip ul {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  overflow-x: auto;
+  padding-block: .7rem .4rem;
+  scrollbar-width: thin;
+}
+.technology-strip li { flex: 1 0 auto; gap: .35rem; padding-inline: .65rem; white-space: nowrap; }
+.technology-strip .tech-brand-label { margin-left: 0; font-size: .86rem; }
+.brand-cisco, .brand-vmware { filter: invert(1); }
+.brand-aws { background: #eef4fb; border-radius: .3rem; object-fit: contain; padding: 2px; }
+@media (max-width: 76rem) { .header-socials { display: none; } }
+@media (max-width: 64rem) {
+  header .bar { width: calc(100% - 3rem); }
+
+}
+@media (max-width: 35rem) {
+  header .bar { width: calc(100% - 2rem); }
+  header .bar .brand { flex: auto; }
+
+}
+
+.architecture .diagram-full { display: grid; gap: .5rem; text-decoration: none; }
+.architecture .diagram-full img { width: 100%; height: auto; display: block; border-radius: .65rem; }
+.architecture .diagram-full span { text-decoration: underline; }
+.diagram-transcript { margin-top: .65rem; }
+.diagram-transcript summary { cursor: pointer; }
+.architecture .diagram-transcript ul { margin-top: .5rem; padding-left: 1.4rem; }
+.architecture .diagram-transcript li { border: 0; padding: .2rem 0; background: transparent; }
+.incident-steps dt { font-weight: 700; margin-top: .75rem; }
+.incident-steps dd { margin: .2rem 0 0; color: var(--muted); }

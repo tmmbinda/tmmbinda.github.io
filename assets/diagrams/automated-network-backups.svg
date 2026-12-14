@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 591" role="img" aria-labelledby="title description">
+<title id="title">Configuration backup workflow</title><desc id="description">SSH retrieval and SFTP reflect the professional workflow. File integrity and error-path exercises are shown as demonstration checks.</desc>
+<rect width="100%" height="100%" rx="18" fill="#091725"/>
+<g font-family="Inter, Segoe UI, sans-serif">
+<text x="28" y="44" font-size="24" font-weight="700" fill="#f0f8ff">Configuration backup workflow</text>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#62cce9"/></marker></defs>
+<path d="M334 122H383" fill="none" stroke="#62cce9" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M386 132H355V237H337" fill="none" stroke="#62cce9" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M334 227H383" fill="none" stroke="#62cce9" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M386 237H355V342H337" fill="none" stroke="#62cce9" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M334 332H383" fill="none" stroke="#62cce9" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="85" width="306" height="74" rx="10" fill="#11283d" stroke="#38bfe9"/>
+<circle cx="50" cy="110" r="12" fill="#176080"/><text x="50" y="115" text-anchor="middle" fill="#fff" font-size="15">1</text>
+<text x="71" y="115" fill="#f0f8ff" font-size="20" font-weight="700">Device inventory</text><text x="71" y="140" fill="#b6cde0" font-size="16">26 routers and 50+ switches</text>
+<rect x="386" y="85" width="306" height="74" rx="10" fill="#11283d" stroke="#38bfe9"/>
+<circle cx="408" cy="110" r="12" fill="#176080"/><text x="408" y="115" text-anchor="middle" fill="#fff" font-size="15">2</text>
+<text x="429" y="115" fill="#f0f8ff" font-size="20" font-weight="700">Python orchestration</text><text x="429" y="140" fill="#b6cde0" font-size="16">Paramiko SSH client</text>
+<rect x="28" y="190" width="306" height="74" rx="10" fill="#11283d" stroke="#38bfe9"/>
+<circle cx="50" cy="215" r="12" fill="#176080"/><text x="50" y="220" text-anchor="middle" fill="#fff" font-size="15">3</text>
+<text x="71" y="220" fill="#f0f8ff" font-size="20" font-weight="700">Configuration retrieval</text><text x="71" y="245" fill="#b6cde0" font-size="16">Read running configuration</text>
+<rect x="386" y="190" width="306" height="74" rx="10" fill="#11283d" stroke="#38bfe9"/>
+<circle cx="408" cy="215" r="12" fill="#176080"/><text x="408" y="220" text-anchor="middle" fill="#fff" font-size="15">4</text>
+<text x="429" y="220" fill="#f0f8ff" font-size="20" font-weight="700">SFTP transfer</text><text x="429" y="245" fill="#b6cde0" font-size="16">Backup destination</text>
+<rect x="28" y="295" width="306" height="74" rx="10" fill="#11283d" stroke="#38bfe9"/>
+<circle cx="50" cy="320" r="12" fill="#176080"/><text x="50" y="325" text-anchor="middle" fill="#fff" font-size="15">5</text>
+<text x="71" y="325" fill="#f0f8ff" font-size="20" font-weight="700">Backup storage</text><text x="71" y="350" fill="#b6cde0" font-size="16">Retained configuration files</text>
+<rect x="386" y="295" width="306" height="74" rx="10" fill="#11283d" stroke="#38bfe9"/>
+<circle cx="408" cy="320" r="12" fill="#176080"/><text x="408" y="325" text-anchor="middle" fill="#fff" font-size="15">6</text>
+<text x="429" y="325" fill="#f0f8ff" font-size="20" font-weight="700">Validation and logging</text><text x="429" y="350" fill="#b6cde0" font-size="16">Reconstructed demo checks</text>
+<text x="28" y="400" fill="#62ddff" font-size="18" font-weight="700">Connections and direction</text>
+<text x="34" y="428" fill="#e6f2fd" font-size="18">1 &#8594; 2</text><text x="105" y="428" fill="#b6cde0" font-size="17">Device list</text>
+<text x="34" y="456" fill="#e6f2fd" font-size="18">2 &#8594; 3</text><text x="105" y="456" fill="#b6cde0" font-size="17">SSH</text>
+<text x="34" y="484" fill="#e6f2fd" font-size="18">3 &#8594; 4</text><text x="105" y="484" fill="#b6cde0" font-size="17">Configuration</text>
+<text x="34" y="512" fill="#e6f2fd" font-size="18">4 &#8594; 5</text><text x="105" y="512" fill="#b6cde0" font-size="17">Transfer</text>
+<text x="34" y="540" fill="#e6f2fd" font-size="18">5 &#8594; 6</text><text x="105" y="540" fill="#b6cde0" font-size="17">Integrity and errors</text>
+</g>
+</svg>

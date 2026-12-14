@@ -1,0 +1,4 @@
+[
+  {"label": "demo-router", "host": "router.example.invalid"},
+  {"label": "demo-switch", "host": "switch.example.invalid"}
+]

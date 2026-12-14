@@ -8,7 +8,6 @@
   <meta name="description" content="Tatenda McGregor Mbinda is a network and infrastructure engineer with over 10 years in enterprise networking, systems administration, security, and cloud projects.">
   <title>Tatenda McGregor Mbinda | Network &amp; Infrastructure Engineer</title>
   <style>
-    @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
 
     :root {
       color-scheme: dark;
@@ -166,10 +165,6 @@
     #interests {
       background: var(--surface);
     }
-    .interest-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1rem; }
-    .interest-card { grid-column: span 2; border-left: 2px solid var(--accent); }
-    .interest-card h3 { display: flex; align-items: center; gap: .75rem; }
-    .interest-card .project-icon { flex: none; }
     @media (max-width: 58rem) { .interest-card { grid-column: span 3; } }
     @media (max-width: 35rem) { .interest-card { grid-column: 1 / -1; } }
 
@@ -274,18 +269,7 @@
 
 :root { --bg: #06101d; --surface: #091a2c; --card: #0c2034; --accent: #35ccff; --blue: #70ddff; --line: #2d5372; }
 body::before { background: var(--bg); }
-header { background: #071322f7; }
 .wrap { width: min(86rem, calc(100% - 5.5rem)); }
-.bar { gap: .5rem 1rem; min-height: 4.25rem; }
-.bar .brand { display: flex; align-items: center; gap: .65rem; padding: 0; border: 0; color: var(--ink); font-size: 1rem; letter-spacing: -.025em; }
-.brand svg, .header-socials svg { flex: none; width: 1.65rem; height: 1.65rem; color: var(--accent); }
-.brand small { display: block; margin-top: .15rem; color: var(--muted); font: 400 .78rem/1.3 var(--body-font); letter-spacing: 0; }
-#primary-nav ul { column-gap: .9rem; }
-#primary-nav a { color: var(--ink); }
-#primary-nav a[aria-current="location"] { color: var(--blue); }
-.header-socials { display: flex; gap: .6rem; }
-.header-socials a { display: grid; place-items: center; min-width: 2rem; min-height: 2rem; }
-.header-socials svg { width: 1.2rem; height: 1.2rem; }
 main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%, #071727 53%, #06101d 90%); }
 .hero .hero-inner { display: grid; grid-template-columns: minmax(0, 1.36fr) minmax(0, 1.04fr) minmax(14rem, .86fr); gap: clamp(1rem, 2vw, 2rem); align-items: center; padding-block: clamp(1.5rem, 2.35vw, 2.4rem); }
 .hero .hero-intro { display: block; min-width: 0; }
@@ -308,18 +292,9 @@ main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%
 .hero-focus strong, .hero-focus small { display: block; line-height: 1.4; }
 .hero-focus small { color: #b9ccdf; font-size: .84rem; }
 .technology-strip { border-block: 1px solid #284b66; background: #071727b8; }
-.technology-strip ul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); align-items: center; padding-block: .8rem; gap: .4rem 0; }
+
 .technology-strip li + li { border-left: 1px solid #284b66; }
 .technology-strip li { display: flex; align-items: center; justify-content: center; min-height: 42px; padding-inline: .4rem; }
-.tech-logo { display: block; max-width: 100%; background: url("./portfolio-reference-art.webp") no-repeat; mix-blend-mode: screen; }
-.tech-logo--azure { width: 82.18px; aspect-ratio: 113 / 44; background-size: 1249.5575% 2531.8182%; background-position: 19.1686% 51.1215%; }
-.tech-logo--ansible { width: 88.98px; aspect-ratio: 114 / 41; background-size: 1238.5965% 2717.0732%; background-position: 82.6656% 51.0718%; }
-.tech-logo--aws { width: 45.51px; aspect-ratio: 64 / 45; background-size: 2206.2500% 2475.5556%; background-position: 9.0504% 51.0758%; }
-.tech-logo--cisco { width: 56.00px; aspect-ratio: 77 / 44; background-size: 1833.7662% 2531.8182%; background-position: 31.9850% 51.0280%; }
-.tech-logo--vmware { width: 90.95px; aspect-ratio: 108 / 38; background-size: 1307.4074% 2931.5789%; background-position: 43.5583% 51.0223%; }
-.tech-logo--windows { width: 113.68px; aspect-ratio: 135 / 38; background-size: 1045.9259% 2931.5789%; background-position: 57.7917% 51.1152%; }
-.tech-logo--linux { width: 69.82px; aspect-ratio: 96 / 44; background-size: 1470.8333% 2531.8182%; background-position: 70.5927% 51.1215%; }
-.tech-logo--docker { width: 88.98px; aspect-ratio: 114 / 41; background-size: 1238.5965% 2717.0732%; background-position: 94.2219% 51.0718%; }
 #projects { background: radial-gradient(ellipse at 50% 0%, #0a233a, #06101d 48rem); }
 #projects > .section { padding-top: clamp(2rem, 3.2vw, 3rem); }
 .featured { margin-bottom: 2.6rem; }
@@ -346,15 +321,6 @@ main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%
 .feature-copy h3 a:hover, .feature-copy h3 a:focus-visible { text-decoration: underline; color: var(--blue); }
 .feature-copy p { font-size: .94rem; }
 .feature-copy .tech-badges { margin-bottom: 0; }
-@media (max-width: 70rem) {
-  .technology-strip ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .technology-strip li:nth-child(4n + 1) { border-left: 0; }
-}
-@media (max-width: 30rem) {
-  .technology-strip ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .technology-strip li:nth-child(odd) { border-left: 0; }
-}
-@media (max-width: 76rem) { .header-socials { display: none; } }
 @media (max-width: 64rem) {
   .wrap { width: calc(100% - 3rem); }
   .hero .hero-inner { grid-template-columns: minmax(0, 1fr) minmax(0, .85fr); }
@@ -378,16 +344,25 @@ main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%
   <meta property="og:title" content="Tatenda McGregor Mbinda | Network &amp; Infrastructure Engineer">
   <meta property="og:description" content="Enterprise network engineering, systems administration, infrastructure security, automation, and cloud case studies.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="./linked.jpg">
+  <meta property="og:image" content="https://tmmbinda.github.io/portfolio-reference-art.webp">
+  <meta property="og:url" content="https://tmmbinda.github.io/">
+  <link rel="canonical" href="https://tmmbinda.github.io/">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Tatenda McGregor Mbinda","jobTitle":"Network & Infrastructure Engineer","sameAs":["https://github.com/tmmbinda","https://linkedin.com/in/tmmbinda"]}</script>
   <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=optional" media="print" onload="this.media='all'">
+  <noscript><style>
+    @media (max-width: 35rem) {
+      .bar .menu-toggle { display: none; }
+      .bar .menu-toggle + #primary-nav { display: block; position: static; padding: 0; border: 0; max-height: none; }
+    }
+  </style></noscript>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap bar">
       <a class="brand" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 19h12a4 4 0 0 0 0-8h-1a6 6 0 0 0-11-2 5 5 0 0 0 0 10Z"/></svg><span><strong>Tatenda McGregor Mbinda</strong><small>IT Infrastructure | Networking | Cloud</small></span></a>
-      <button class="button menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="true" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path class="icon-menu" d="M4 6h16M4 12h16M4 18h16"/><path class="icon-close" d="m6 6 12 12M18 6 6 18"/></svg>Menu</button>
+      <button class="button menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path class="icon-menu" d="M4 6h16M4 12h16M4 18h16"/><path class="icon-close" d="m6 6 12 12M18 6 6 18"/></svg>Menu</button>
       <nav id="primary-nav" aria-label="Main navigation">
         <ul>
           <li><a href="#home">Home</a></li>
@@ -428,18 +403,18 @@ main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%
         </aside>
       </div>
       <div class="technology-strip">
-        <ul class="wrap" aria-label="Core technologies">
-          <li><span class="tech-logo tech-logo--aws" role="img" aria-label="AWS"></span></li>
-          <li><span class="tech-logo tech-logo--azure" role="img" aria-label="Microsoft Azure"></span></li>
-          <li><span class="tech-logo tech-logo--cisco" role="img" aria-label="Cisco"></span></li>
-          <li><span class="tech-logo tech-logo--vmware" role="img" aria-label="VMware"></span></li>
-          <li><span class="tech-logo tech-logo--windows" role="img" aria-label="Windows Server"></span></li>
-          <li><span class="tech-logo tech-logo--linux" role="img" aria-label="Linux"></span></li>
-          <li><span class="tech-logo tech-logo--ansible" role="img" aria-label="Ansible"></span></li>
-          <li><span class="tech-logo tech-logo--docker" role="img" aria-label="Docker"></span></li>
-          <li><img class="tech-brand-icon" src="assets/logos/python.svg" alt=""><span class="tech-brand-label">Python</span></li>
-          <li><img class="tech-brand-logo" src="assets/logos/sophos.svg" alt="Sophos"></li>
-          <li><img class="tech-brand-logo" src="assets/logos/solarwinds.png" alt="SolarWinds"></li>
+        <ul class="wrap" aria-label="Core technologies" tabindex="0">
+          <li><img class="tech-brand-icon brand-aws" src="assets/logos/aws.svg" width="26" height="26" alt=""><span class="tech-brand-label">AWS</span></li>
+          <li><img class="tech-brand-icon brand-azure" src="assets/logos/azure.svg" width="26" height="26" alt=""><span class="tech-brand-label">Microsoft Azure</span></li>
+          <li><img class="tech-brand-icon brand-cisco" src="assets/logos/cisco.svg" width="26" height="26" alt=""><span class="tech-brand-label">Cisco</span></li>
+          <li><img class="tech-brand-icon brand-vmware" src="assets/logos/vmware.svg" width="26" height="26" alt=""><span class="tech-brand-label">VMware</span></li>
+          <li><img class="tech-brand-icon brand-windows" src="assets/logos/windows.svg" width="26" height="26" alt=""><span class="tech-brand-label">Windows Server</span></li>
+          <li><img class="tech-brand-icon brand-linux" src="assets/logos/linux.svg" width="26" height="26" alt=""><span class="tech-brand-label">Linux</span></li>
+          <li><img class="tech-brand-icon brand-ansible" src="assets/logos/ansible.svg" width="26" height="26" alt=""><span class="tech-brand-label">Ansible</span></li>
+          <li><img class="tech-brand-icon brand-docker" src="assets/logos/docker.svg" width="26" height="26" alt=""><span class="tech-brand-label">Docker</span></li>
+          <li><img class="tech-brand-icon" src="assets/logos/python.svg" width="21" height="25" alt=""><span class="tech-brand-label">Python</span></li>
+          <li><img class="tech-brand-logo" src="assets/logos/sophos.svg" width="161" height="16" alt="Sophos"></li>
+          <li><img class="tech-brand-logo" src="assets/logos/solarwinds.png" width="328" height="56" alt="SolarWinds"></li>
         </ul>
         <p class="wrap tech-context">Production tools, project technologies, and learning interests. See Technical Expertise for context.</p>
       </div>
@@ -449,11 +424,11 @@ main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%
         <h2 id="achievements-heading">Professional Experience at a Glance</h2>
         <ul>
           <li><strong>10+</strong><span>Years of IT experience</span></li>
-          <li><strong>13</strong><span>Enterprise sites and data centers supported</span></li>
+          <li><strong>13</strong><span>Locations supported: 11 sites and two data centers</span></li>
           <li><strong>9</strong><span>Branch infrastructure projects</span></li>
           <li><strong>700+</strong><span>Endpoints included in modernization initiatives</span></li>
           <li><strong>76+</strong><span>Network devices covered by configuration backup automation</span></li>
-          <li><strong>2M+</strong><span>Customers served by supported banking infrastructure</span></li>
+          <li><strong>2M+</strong><span>Customers served by the bank whose infrastructure I supported</span></li>
         </ul>
       </div>
     </section>
@@ -507,7 +482,7 @@ main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%
     </article>
     </div>
   </div>
-  <details class="more-projects">
+  <details id="all-projects" class="more-projects">
     <summary>Additional Engineering and Academic Projects</summary>
     <div class="project-filters" role="group" aria-label="Filter projects by category" hidden>
       <button type="button" class="button" data-category="all" aria-pressed="true">All Projects</button>
@@ -651,11 +626,29 @@ main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%
       <div class="wrap section">
         <h2>Certifications</h2>
         <div class="grid expertise-grid">
-          <a class="card certification-tile" href="https://www.credly.com/badges/22b01572-16ad-4850-a998-009cd2e79d83/public_url"><h3>Cisco Certified Network Associate (CCNA)</h3><p class="meta">Cisco</p><span>Verify CCNA on Credly</span></a>
-          <a class="card certification-tile" href="https://www.credly.com/badges/0e627cec-43bc-4600-8731-b7ddd4fdbabd/public_url"><h3>AWS Certified Solutions Architect – Associate</h3><p class="meta">Amazon Web Services</p><span>Verify on Credly</span></a>
-          <a class="card certification-tile" href="https://www.credly.com/badges/bd698f61-2fb8-4d8f-8911-39fa83117b18/public_url"><h3>AWS Certified SysOps Administrator – Associate</h3><p class="meta">Amazon Web Services</p><span>Verify on Credly</span></a>
+          <a class="card certification-tile" href="https://www.credly.com/badges/22b01572-16ad-4850-a998-009cd2e79d83/public_url">
+            <img class="certification-badge" src="assets/certifications/ccna.png" width="340" height="340" alt="" loading="lazy" decoding="async">
+            <h3>Cisco Certified Network Associate (CCNA)</h3><p class="meta">Cisco</p>
+            <p class="certification-status">Verified active</p>
+            <p class="certification-dates">Issued <time datetime="2026-11-13">Nov 13, 2026</time><br>Expires <time datetime="2029-11-13">Nov 13, 2029</time></p>
+            <span>Verify on Credly</span>
+          </a>
+          <a class="card certification-tile" href="https://www.credly.com/badges/0e627cec-43bc-4600-8731-b7ddd4fdbabd/public_url">
+            <img class="certification-badge" src="assets/certifications/aws-solutions-architect.png" width="340" height="340" alt="" loading="lazy" decoding="async">
+            <h3>AWS Certified Solutions Architect – Associate</h3><p class="meta">Amazon Web Services</p>
+            <p class="certification-status">Verified active</p>
+            <p class="certification-dates">Issued <time datetime="2024-12-29">Dec 29, 2024</time><br>Expires <time datetime="2027-12-29">Dec 29, 2027</time></p>
+            <span>Verify on Credly</span>
+          </a>
+          <a class="card certification-tile" href="https://www.credly.com/badges/bd698f61-2fb8-4d8f-8911-39fa83117b18/public_url">
+            <img class="certification-badge" src="assets/certifications/aws-sysops-administrator.png" width="340" height="340" alt="" loading="lazy" decoding="async">
+            <h3>AWS Certified SysOps Administrator – Associate</h3><p class="meta">Amazon Web Services</p>
+            <p class="certification-status">Verified active</p>
+            <p class="certification-dates">Issued <time datetime="2025-02-09">Feb 9, 2025</time><br>Expires <time datetime="2028-02-09">Feb 9, 2028</time></p>
+            <span>Verify on Credly</span>
+          </a>
         </div>
-        <p>Select a certification to view its public badge on Credly.</p>
+        <p>Status checked against Credly on <time datetime="2026-12-13">December 13, 2026</time>. Open a badge for the latest issuer record.</p>
       </div>
     </section>
     <section id="about">
@@ -664,52 +657,17 @@ main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%
         <div>
           <h2>About Me</h2>
           <p>I am a network and infrastructure engineer with over 10 years of experience in banking and public-sector IT. My background includes enterprise networking, systems administration, infrastructure security, data center operations, disaster recovery, and technical leadership.</p>
-          <p>I have supported business-critical systems, modernized enterprise networks, and contributed to infrastructure reliability and security. My graduate studies have expanded my work in cloud infrastructure and automation. I am interested in building secure, reliable infrastructure across on-premises, hybrid, and cloud environments.</p>
+          <p>I have supported business-critical systems, modernized enterprise networks, and contributed to infrastructure reliability and security. My graduate studies have expanded my work in cloud infrastructure and automation. I am interested in reliable hybrid infrastructure and applying automation to reduce routine operational work.</p>
           <div id="education">
             <h3>Education</h3>
             <ul class="credentials">
-              <li><strong>The George Washington University</strong><br>M.S. in Information Systems Technology (STEM). Expected December 2026, per résumé. GPA 3.91/4.00.</li>
+              <li><strong>The George Washington University</strong><br>M.S. in Information Systems Technology (STEM). Expected December 2026. GPA 3.91/4.00.</li>
               <li><strong>Midlands State University</strong><br>B.S. in Information Systems. Completed May 2013.</li>
             </ul>
           </div>
           <div class="actions"><a class="button" href="Tatenda_McGregor_Mbinda_Resume.pdf" download>Download Résumé</a></div>
         </div>
       </div>
-    <div id="interests" aria-labelledby="interests-heading">
-      <div class="wrap section">
-        <h2 id="interests-heading">Professional Interests</h2>
-        <div class="interest-grid">
-          <article class="card interest-card">
-            <h3><span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="5" rx="1"/><path d="M12 7v5m-7 5v-5h14v5"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/></svg></span>Enterprise Network Engineering</h3>
-            <p>Designing and modernizing reliable routing, switching, and connectivity across enterprise sites.</p>
-          </article>
-          <article class="card interest-card">
-            <h3><span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01m4 0h6m-6-11h6"/></svg></span>Systems Administration</h3>
-            <p>Keeping Windows and Linux environments reliable through identity management, patching, monitoring, and recovery planning.</p>
-          </article>
-          <article class="card interest-card">
-            <h3><span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a5 5 0 1 1 1-10 6 6 0 0 1 11 3 3.5 3.5 0 0 1 0 7H7z"/></svg></span>Cloud Architecture and Infrastructure</h3>
-            <p>Designing cloud environments with resilience, scalability, security, and operational cost in mind.</p>
-          </article>
-          <article class="card interest-card">
-            <h3><span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v5c0 5 4 9 9 11 5-2 9-6 9-11V6zM8 12l3 3 5-5"/></svg></span>Network and Infrastructure Security</h3>
-            <p>Strengthening infrastructure through segmentation, access controls, secure connectivity, and device hardening.</p>
-          </article>
-          <article class="card interest-card">
-            <h3><span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 0 1 15-6l3 3m0-5v5h-5M21 13a9 9 0 0 1-15 6l-3-3m0 5v-5h5m5-9-4 6h6l-4 5"/></svg></span>Infrastructure Automation</h3>
-            <p>Using scripts and repeatable workflows to simplify backups, provisioning, and routine administration.</p>
-          </article>
-          <article class="card interest-card">
-            <h3><span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4m-12-3h4m-2-2v4"/></svg></span>Artificial Intelligence for Business Applications</h3>
-            <p>Exploring how AI can streamline business workflows and support analysis and decision-making.</p>
-          </article>
-          <article class="card interest-card">
-            <h3><span class="project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6m-5 3h4m-5-6c0-2-3-2.5-3-6a6 6 0 0 1 12 0c0 3.5-3 4-3 6zM12 1v1M3 6l1 1m16 0 1-1"/></svg></span>Emerging Technologies</h3>
-            <p>Evaluating new tools for practical applications in enterprise IT and business operations.</p>
-          </article>
-        </div>
-      </div>
-    </div>
     </section>
     <section id="contact">
       <div class="wrap section">
@@ -727,7 +685,6 @@ main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%
     </div>
   </footer>
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
 
     const header = document.querySelector('header');
     if ('ResizeObserver' in window) {
@@ -778,6 +735,15 @@ main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%
       }
     }
   
+    function openProjectDirectoryFromHash() {
+      if (location.hash === '#all-projects') {
+        document.getElementById('all-projects').open = true;
+      }
+    }
+
+    openProjectDirectoryFromHash();
+    window.addEventListener('hashchange', openProjectDirectoryFromHash);
+
     const filters = document.querySelector('.project-filters');
     const status = document.querySelector('.project-status');
     const groups = [...document.querySelectorAll('.project-group')];
@@ -804,32 +770,7 @@ main > section.hero { background: radial-gradient(ellipse at 56% 38%, #003554 0%
     showCategory('all');
 
   
-    const phoneMenu = document.querySelector('.menu-toggle');
-    const phoneNav = document.getElementById('primary-nav');
-    const phoneWidth = window.matchMedia('(max-width: 35rem)');
-
-    function setMenuExpanded(expanded) {
-      phoneMenu.setAttribute('aria-expanded', String(expanded));
-    }
-
-    function updatePhoneMenu() {
-      phoneMenu.hidden = !phoneWidth.matches;
-      setMenuExpanded(!phoneWidth.matches);
-    }
-
-    phoneMenu.addEventListener('click', () => setMenuExpanded(phoneMenu.getAttribute('aria-expanded') !== 'true'));
-    phoneNav.addEventListener('click', event => {
-      if (!phoneWidth.matches || !event.target.closest('a')) return;
-      setMenuExpanded(false);
-      phoneMenu.focus({ preventScroll: true });
-    });
-    phoneMenu.closest('header').addEventListener('keydown', event => {
-      if (event.key !== 'Escape' || !phoneWidth.matches || phoneMenu.getAttribute('aria-expanded') !== 'true') return;
-      setMenuExpanded(false);
-      phoneMenu.focus();
-    });
-    phoneWidth.addEventListener('change', updatePhoneMenu);
-    updatePhoneMenu();
   </script>
+  <script src="project-navigation.js" defer></script>
 </body>
 </html>

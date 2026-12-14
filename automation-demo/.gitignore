@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+backup-output/
+inventory.lab.json
+*.cfg
+!sample-backup.cfg

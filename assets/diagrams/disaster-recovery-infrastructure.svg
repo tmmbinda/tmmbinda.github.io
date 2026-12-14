@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 458" role="img" aria-labelledby="title description">
+<title id="title">Primary and disaster recovery environments</title><desc id="description">Direct fiber and recovery support are documented. No measured change to RTO or RPO is claimed.</desc>
+<rect width="100%" height="100%" rx="18" fill="#091725"/>
+<g font-family="Inter, Segoe UI, sans-serif">
+<text x="28" y="44" font-size="24" font-weight="700" fill="#f0f8ff">Primary and disaster recovery environments</text>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#62cce9"/></marker></defs>
+<path d="M334 122H383" fill="none" stroke="#62cce9" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M181 159V187" fill="none" stroke="#62cce9" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M334 237H367V132H383" fill="none" stroke="#62cce9" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M539 159V187" fill="none" stroke="#62cce9" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="85" width="306" height="74" rx="10" fill="#11283d" stroke="#38bfe9"/>
+<circle cx="50" cy="110" r="12" fill="#176080"/><text x="50" y="115" text-anchor="middle" fill="#fff" font-size="15">1</text>
+<text x="71" y="115" fill="#f0f8ff" font-size="20" font-weight="700">Primary data center</text><text x="71" y="140" fill="#b6cde0" font-size="16">Production banking services</text>
+<rect x="386" y="85" width="306" height="74" rx="10" fill="#11283d" stroke="#38bfe9"/>
+<circle cx="408" cy="110" r="12" fill="#176080"/><text x="408" y="115" text-anchor="middle" fill="#fff" font-size="15">2</text>
+<text x="429" y="115" fill="#f0f8ff" font-size="20" font-weight="700">DR data center</text><text x="429" y="140" fill="#b6cde0" font-size="16">Recovery infrastructure</text>
+<rect x="28" y="190" width="306" height="74" rx="10" fill="#11283d" stroke="#38bfe9"/>
+<circle cx="50" cy="215" r="12" fill="#176080"/><text x="50" y="220" text-anchor="middle" fill="#fff" font-size="15">3</text>
+<text x="71" y="220" fill="#f0f8ff" font-size="20" font-weight="700">Core banking backups</text><text x="71" y="245" fill="#b6cde0" font-size="16">Protected application data</text>
+<rect x="386" y="190" width="306" height="74" rx="10" fill="#11283d" stroke="#38bfe9"/>
+<circle cx="408" cy="215" r="12" fill="#176080"/><text x="408" y="220" text-anchor="middle" fill="#fff" font-size="15">4</text>
+<text x="429" y="220" fill="#f0f8ff" font-size="20" font-weight="700">Recovery operations</text><text x="429" y="245" fill="#b6cde0" font-size="16">Business continuity support</text>
+<text x="28" y="295" fill="#62ddff" font-size="18" font-weight="700">Connections and direction</text>
+<text x="34" y="323" fill="#e6f2fd" font-size="18">1 &#8594; 2</text><text x="105" y="323" fill="#b6cde0" font-size="17">Direct fiber</text>
+<text x="34" y="351" fill="#e6f2fd" font-size="18">1 &#8594; 3</text><text x="105" y="351" fill="#b6cde0" font-size="17">Backup scope</text>
+<text x="34" y="379" fill="#e6f2fd" font-size="18">3 &#8594; 2</text><text x="105" y="379" fill="#b6cde0" font-size="17">Replication support</text>
+<text x="34" y="407" fill="#e6f2fd" font-size="18">2 &#8594; 4</text><text x="105" y="407" fill="#b6cde0" font-size="17">Recovery dependency</text>
+</g>
+</svg>

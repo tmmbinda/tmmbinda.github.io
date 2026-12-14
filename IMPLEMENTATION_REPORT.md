@@ -32,3 +32,16 @@ Reorganized the homepage around enterprise network and infrastructure engineerin
 ## Run and publish
 
 Open `index.html` directly for local review. For HTTP behavior, run `python -m http.server 8000` in the project folder and open `http://localhost:8000/`. Keep the homepage, stylesheets, script, favicon, WebP, portrait, résumé PDF, and `projects/` in the same relative layout when publishing. Keep the backup archive and review screenshots out of the public publishing source. See [REMAINING_TASKS.md](REMAINING_TASKS.md) before publishing. No remote push or deployment was performed.
+
+## Phase 2 implementation
+
+The local portfolio now uses one header design and menu behavior across all 16 pages. The homepage retains its structure and dark navy branding, and the former standalone interests content is folded into About. Individual technology images replaced the eight cropped ribbon images. The verified Credly cards and one-page approved résumé are preserved.
+
+- Modified the homepage, shared `portfolio.css`, and the existing project HTML pages. The shared navigation script now also serves the homepage.
+- Added `robots.txt`, `sitemap.xml`, eight standalone logo SVGs, nine technical diagrams and eight diagram-based social previews under `assets/`, and a reconstructed Python backup demo under `automation-demo/`.
+- Expanded the network modernization, Active Directory, wired 802.1X, backup automation, SAIS Care, firewall, disaster recovery, and wireless cases. Added the LLDP/CDP power negotiation troubleshooting sequence. Related-project links, direct access back to the expandable project directory, résumé downloads, and contact links are available on project pages.
+- Kept SAIS Care at documented application-layer scope. The recovery-time, wireless incidents, and MTTR improvement figures remain excluded without source evidence. Kept the two-million figure as the bank’s scale and used the narrower 11 sites and two data centers for direct scope. Reconfirmed graduation remains expected.
+- Added a canonical URL for each page, complete SAIS Care SEO copy, diagram-specific preview images for the eight covered projects, and a sitemap and robots policy for the configured GitHub Pages origin. Removed portrait previews from unrelated project pages.
+- See [TEST_RESULTS.md](TEST_RESULTS.md) for executed tests, [TECHNICAL_EVIDENCE_REQUIRED.md](TECHNICAL_EVIDENCE_REQUIRED.md) for source gaps, and [PORTFOLIO_AUDIT.md](PORTFOLIO_AUDIT.md) for the 93/100 editorial reassessment.
+
+Review locally with a static HTTP server. When explicitly ready to deploy, stage the changed HTML/CSS, the new image and diagram assets, the public demo files, sitemap, and robots file together. Keep credentials, backup archives, generated device output, and internal review screenshots out of the deployment. No commit, push, or deployment was performed during Phase 2.
