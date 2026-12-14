@@ -64,7 +64,6 @@ footer .footer-links { row-gap: .6rem; }
 
 }
 @media (max-width: 48rem) {
-  .hero h1 { font-size: clamp(2rem, 5.5vw, 3.4rem); }
   #about .about { grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); }
 }
 @media (max-width: 35rem) {
@@ -122,3 +121,15 @@ header .bar .brand { display: flex; align-items: center; gap: .65rem; min-width:
 .architecture .diagram-transcript li { border: 0; padding: .2rem 0; background: transparent; }
 .incident-steps dt { font-weight: 700; margin-top: .75rem; }
 .incident-steps dd { margin: .2rem 0 0; color: var(--muted); }
+
+/* Keep comfortable type at default zoom, including split-window widths. */
+.section { padding-block: clamp(1.65rem, 3.5vw, 3rem); }
+main > section h2 { font-size: clamp(1.45rem, 1.7vw + .55rem, 2rem); }
+.project-detail h1 { font-size: clamp(1.85rem, 2.35vw + .65rem, 2.9rem); line-height: 1.15; }
+.feature-card .feature-art { aspect-ratio: 3.2; }
+@media (min-width: 35.01rem) and (max-width: 64rem) {
+  .hero-art { max-width: 19rem; }
+  .hero-focus { padding: .8rem 1rem; }
+  .hero-focus h2 { margin-bottom: .5rem; }
+  .hero-focus ul { gap: .55rem .85rem; }
+}
