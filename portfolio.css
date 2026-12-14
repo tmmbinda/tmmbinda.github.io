@@ -133,3 +133,6 @@ main > section h2 { font-size: clamp(1.45rem, 1.7vw + .55rem, 2rem); }
   .hero-focus h2 { margin-bottom: .5rem; }
   .hero-focus ul { gap: .55rem .85rem; }
 }
+
+.footer-page-views:not([hidden]) { display: inline-block; margin-top: .55rem; }
+.footer-page-views img { display: block; height: 20px; width: auto; }

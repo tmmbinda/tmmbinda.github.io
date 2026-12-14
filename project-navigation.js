@@ -25,3 +25,16 @@ document.getElementById('year').textContent = new Date().getFullYear();
     });
     phoneWidth.addEventListener('change', updatePhoneMenu);
     updatePhoneMenu();
+
+const footerPageViews = document.querySelector('.footer-page-views');
+if (footerPageViews && location.origin === 'https://tmmbinda.github.io') {
+  const badge = new Image();
+  badge.alt = 'Site page views and statistics';
+  badge.height = 20;
+  badge.referrerPolicy = 'no-referrer';
+  badge.addEventListener('load', () => {
+    footerPageViews.append(badge);
+    footerPageViews.hidden = false;
+  }, { once: true });
+  badge.src = 'https://hits.sh/tmmbinda.github.io.svg?view=total&label=Page%20views&color=176080&labelColor=15283c';
+}
