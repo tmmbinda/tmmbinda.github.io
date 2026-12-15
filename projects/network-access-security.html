@@ -5,12 +5,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Enterprise Network Access Control | Tatenda McGregor Mbinda</title>
+  <title>Enterprise Wired 802.1X Network Access Control | Tatenda McGregor Mbinda</title>
   <link rel="stylesheet" href="../project-layout.css">
   <link rel="stylesheet" href="../network-theme.css">
-  <meta name="description" content="Implemented 802.1X authentication across 11 locations using RADIUS and Microsoft Network Policy Server.">
-  <meta property="og:title" content="Enterprise Network Access Control">
-  <meta property="og:description" content="Implemented 802.1X authentication across 11 locations using RADIUS and Microsoft Network Policy Server.">
+  <meta name="description" content="I implemented wired network authentication using Cisco switching and Microsoft NPS with RADIUS.">
+  <meta property="og:title" content="Enterprise Wired 802.1X Network Access Control">
+  <meta property="og:description" content="I implemented wired network authentication using Cisco switching and Microsoft NPS with RADIUS.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://tmmbinda.github.io/projects/network-access-security.html">
   <link rel="canonical" href="https://tmmbinda.github.io/projects/network-access-security.html">
@@ -34,7 +34,7 @@
       <nav id="primary-nav" aria-label="Main navigation">
         <ul>
           <li><a href="../index.html#home">Home</a></li>
-          <li><a href="../index.html#projects" aria-current="location">Projects</a></li>
+          <li><a href="index.html" aria-current="location">Projects</a></li>
           <li><a href="../index.html#experience">Experience</a></li>
           <li><a href="../index.html#certifications">Certifications</a></li>
           <li><a href="../index.html#about">About</a></li>
@@ -48,27 +48,21 @@
   </header>
   <main id="main">
     <article class="wrap section project-detail">
-      <a class="button" href="../index.html#all-projects">Back to All Projects</a>
-      <p class="eyebrow">Professional Projects</p>
-      <h1>Enterprise Network Access Control</h1>
-      <section><h2>Project Overview</h2><p>Implemented 802.1X authentication across 11 locations using RADIUS and Microsoft Network Policy Server.</p></section>
-      <section><h2>Business or Technical Challenge</h2><p>Strengthen controls on devices connecting to the enterprise network.</p></section>
-      <section><h2>Project Scope</h2><p>Wired Cisco access switches, 802.1X, RADIUS, Microsoft NPS, Active Directory, and Group Policy.</p></section>
-      <section><h2>My Role and Responsibilities</h2><p>I implemented network access security and configured authentication and policy integration across the rollout locations.</p></section>
-      <section><h2>Technical Architecture</h2><figure class="architecture"><a class="diagram-full" href="../assets/diagrams/network-access-security.svg"><img src="../assets/diagrams/network-access-security.svg" width="720" height="591" alt="Wired 802.1X request and decision flow" loading="lazy"><span>Open full-size diagram</span></a><figcaption>The scope was wired access across 11 locations. The switch forwards authentication to NPS and enforces the returned decision. Simplified, sanitized representation.</figcaption><details class="diagram-transcript"><summary>Text description</summary><ul><li>Wired endpoint to Cisco access switch: EAPOL.</li><li>Cisco access switch to Microsoft NPS: RADIUS request.</li><li>Microsoft NPS to Active Directory: Identity lookup.</li><li>Microsoft NPS to Cisco access switch: RADIUS response.</li><li>Cisco access switch to Wired port decision: Enforce decision.</li></ul></details></figure></section>
-      <section><h2>Engineering Requirements and Constraints</h2><p>Apply consistent wired admission policies across 11 locations.</p></section>
-      <section><h2>Design Decisions</h2><p>Separate port enforcement on Cisco switches from centralized identity and policy evaluation in NPS and Active Directory.</p></section>
-      <section><h2>Implementation</h2><p>Integrated NPS with directory services, configured Group Policy and network access controls, and deployed the authentication workflow to the sites.</p></section>
-      <section><h2>Technical Challenges and Troubleshooting</h2><p>Policy and endpoint settings needed to align with network access devices for authentication to succeed.</p></section>
-      <section><h2>Security Considerations</h2><p>Admission decisions were based on authentication and policy. Internal rules and addressing are omitted.</p></section>
-      <section><h2>Testing and Validation</h2><p>Validation focused on authentication and access decisions at the network edge.</p></section>
-      <section><h2>Results and Business Impact</h2><p>Extended 802.1X authentication across 11 locations and supported network access compliance.</p></section>
-      <section><h2>Technologies Used</h2><ul class="tech-badges" aria-label="Technologies"><li>802.1X</li><li>RADIUS</li><li>NPS</li><li>Active Directory</li><li>Cisco</li></ul></section>
-      <section><h2>Lessons Learned</h2><p>Test the full authentication path when troubleshooting endpoint admission.</p></section>
-      <nav class="case-navigation" aria-label="Project navigation"><a class="button" href="../index.html#all-projects">Back to All Projects</a>
-        <a class="button" href="active-directory-migration.html">Previous Project</a>
+      <a class="button" href="index.html">Back to All Projects</a>
+      <p class="eyebrow">Steward Bank · Professional engineering experience</p>
+      <h1>Enterprise Wired 802.1X Network Access Control</h1>
+      <p class="case-highlight"><strong>Project highlight</strong> Wired identity-based access using Cisco switching and Microsoft NPS</p>
+      <section><h2>Project Overview</h2><p>I implemented wired network authentication using Cisco switching and Microsoft NPS with RADIUS.</p></section>
+      <section><h2>Business Problem</h2><p>An accessible Ethernet port can allow unauthorized endpoints onto an internal network unless access is controlled.</p></section>
+      <section><h2>Objectives</h2><p>Centralize authentication and enforce access policies on wired ports.</p></section>
+      <section><h2>Role and Responsibilities</h2><p>I configured switch authentication and RADIUS integration with Microsoft NPS and Active Directory. I worked with Group Policy and endpoint settings to support authentication and investigated failures across the endpoint, switch and authentication server.</p></section>
+      <section><h2>Technologies Used</h2><ul class="tech-badges" aria-label="Technologies"><li>IEEE 802.1X</li><li>RADIUS</li><li>NPS</li><li>Active Directory</li><li>Group Policy</li><li>Cisco</li></ul></section>
+      <section><h2>Outcomes and Lessons Learned</h2><p>The implementation strengthened identity-based network access control. It demonstrated that endpoint, switch and authentication services must operate together.</p></section>
+      <section><h2>Technical Architecture</h2><figure class="architecture"><a class="diagram-full" href="../assets/diagrams/portfolio-network-access-security.svg"><img src="../assets/diagrams/portfolio-network-access-security.svg" width="560" height="358" alt="Enterprise Wired 802.1X Network Access Control" loading="lazy" decoding="async"><span>Open full-size diagram</span></a><figcaption>Conceptual illustration of the project workflow.</figcaption><details class="diagram-transcript"><summary>Diagram text description</summary><ul><li>Wired endpoint (supplicant) to Cisco access switch (authenticator): EAPOL.</li><li>Cisco access switch (authenticator) to Microsoft NPS: RADIUS request.</li><li>Microsoft NPS to Active Directory: Directory lookup.</li><li>Microsoft NPS returns the RADIUS access decision to the Cisco switch, which enforces access on the wired port.</li></ul></details></figure></section>
+      <nav class="case-navigation" aria-label="Project navigation">
+        <a class="button" href="index.html">Back to All Projects</a>
+        <a class="button" href="head-office-relocation.html">Previous Project</a>
         <a class="button" href="automated-network-backups.html">Next Project</a>
-        <a class="button" href="gps-fleet-tracking.html">Related Case Study</a>
         <a class="button" href="../Tatenda_McGregor_Mbinda_Resume.pdf" download>Download Résumé</a>
         <a class="button" href="../index.html#contact">Contact Me</a>
       </nav>
@@ -77,7 +71,7 @@
   <footer>
     <div class="wrap">
       <div><p>© <span id="year">2026</span> Tatenda McGregor Mbinda</p><p>IT Infrastructure | Networking | Cloud</p><a class="footer-page-views" href="https://hits.sh/tmmbinda.github.io/" hidden></a></div>
-      <div class="footer-links"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#certifications">Certifications</a><a href="https://linkedin.com/in/tmmbinda">LinkedIn</a><a href="https://github.com/tmmbinda">GitHub</a><a href="mailto:tmmbinda@gmail.com">Email</a><a href="../Tatenda_McGregor_Mbinda_Resume.pdf" download>Résumé</a></div>
+      <div class="footer-links"><a href="index.html">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#certifications">Certifications</a><a href="https://linkedin.com/in/tmmbinda">LinkedIn</a><a href="https://github.com/tmmbinda">GitHub</a><a href="mailto:tmmbinda@gmail.com">Email</a><a href="../Tatenda_McGregor_Mbinda_Resume.pdf" download>Résumé</a></div>
     </div>
   </footer>
   <script src="../project-navigation.js" defer></script>

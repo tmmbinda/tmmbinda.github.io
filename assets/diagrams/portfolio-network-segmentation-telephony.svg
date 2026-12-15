@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" role="img" aria-labelledby="title description">
+<title id="title">Head Office Network Segmentation and IP Telephony</title>
+<desc id="description">Access switch to Data VLAN and Voice VLAN: Logical separation. Data VLAN and Voice VLAN to Authorized network services: Approved service access.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#72ddf8"/></marker></defs>
+<rect width="100%" height="100%" rx="14" fill="#091725"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<path d="M280 68V78H142V111" fill="none" stroke="#72ddf8" stroke-width="2" marker-end="url(#arrow)" />
+<path d="M280 68V78H418V111" fill="none" stroke="#72ddf8" stroke-width="2" marker-end="url(#arrow)" />
+<path d="M142 156V166H280V199" fill="none" stroke="#72ddf8" stroke-width="2" marker-end="url(#arrow)" />
+<path d="M418 156V166H280V199" fill="none" stroke="#72ddf8" stroke-width="2" marker-end="url(#arrow)" />
+<rect x="90" y="26" width="380" height="42" rx="9" fill="#10263b" stroke="#429dbc"/>
+<text x="280.0" y="53.0" text-anchor="middle" fill="#eff8ff" font-size="19" font-weight="600">Access switch</text>
+<text x="294" y="103" text-anchor="middle" fill="#bcd2e5" font-size="16">Logical separation</text>
+<rect x="18" y="114" width="248" height="42" rx="9" fill="#10263b" stroke="#429dbc"/>
+<text x="142.0" y="141.0" text-anchor="middle" fill="#eff8ff" font-size="19" font-weight="600">Data VLAN</text>
+<rect x="294" y="114" width="248" height="42" rx="9" fill="#10263b" stroke="#429dbc"/>
+<text x="418.0" y="141.0" text-anchor="middle" fill="#eff8ff" font-size="19" font-weight="600">Voice VLAN</text>
+<text x="306" y="192" text-anchor="start" fill="#bcd2e5" font-size="16">Approved service access</text>
+<rect x="90" y="202" width="380" height="42" rx="9" fill="#10263b" stroke="#429dbc"/>
+<text x="280.0" y="229.0" text-anchor="middle" fill="#eff8ff" font-size="19" font-weight="600">Authorized network services</text>
+</g>
+</svg>

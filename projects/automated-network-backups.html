@@ -8,9 +8,9 @@
   <title>Automated Network Configuration Backups | Tatenda McGregor Mbinda</title>
   <link rel="stylesheet" href="../project-layout.css">
   <link rel="stylesheet" href="../network-theme.css">
-  <meta name="description" content="Built a Python workflow to automate configuration backups for 26 routers and more than 50 switches.">
+  <meta name="description" content="I developed Python automation to collect and transfer network device configurations for backup.">
   <meta property="og:title" content="Automated Network Configuration Backups">
-  <meta property="og:description" content="Built a Python workflow to automate configuration backups for 26 routers and more than 50 switches.">
+  <meta property="og:description" content="I developed Python automation to collect and transfer network device configurations for backup.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://tmmbinda.github.io/projects/automated-network-backups.html">
   <link rel="canonical" href="https://tmmbinda.github.io/projects/automated-network-backups.html">
@@ -34,7 +34,7 @@
       <nav id="primary-nav" aria-label="Main navigation">
         <ul>
           <li><a href="../index.html#home">Home</a></li>
-          <li><a href="../index.html#projects" aria-current="location">Projects</a></li>
+          <li><a href="index.html" aria-current="location">Projects</a></li>
           <li><a href="../index.html#experience">Experience</a></li>
           <li><a href="../index.html#certifications">Certifications</a></li>
           <li><a href="../index.html#about">About</a></li>
@@ -48,28 +48,22 @@
   </header>
   <main id="main">
     <article class="wrap section project-detail">
-      <a class="button" href="../index.html#all-projects">Back to All Projects</a>
-      <p class="eyebrow">Professional Projects</p>
+      <a class="button" href="index.html">Back to All Projects</a>
+      <p class="eyebrow">Steward Bank · Professional engineering experience</p>
       <h1>Automated Network Configuration Backups</h1>
-      <section><h2>Project Overview</h2><p>Built a Python workflow to automate configuration backups for 26 routers and more than 50 switches.</p></section>
-      <section><h2>Business or Technical Challenge</h2><p>Manual configuration collection was repetitive and made consistent backup coverage harder to maintain.</p></section>
-      <section><h2>Project Scope</h2><p>Cisco routers and switches, device inventory, Python, Paramiko, SSH, SFTP, and backup storage.</p></section>
-      <section><h2>My Role and Responsibilities</h2><p>I developed the automation workflow and used it to collect and transfer configurations from the in-scope network devices.</p></section>
-      <section><h2>Technical Architecture</h2><figure class="architecture"><a class="diagram-full" href="../assets/diagrams/automated-network-backups.svg"><img src="../assets/diagrams/automated-network-backups.svg" width="720" height="591" alt="Configuration backup workflow" loading="lazy"><span>Open full-size diagram</span></a><figcaption>SSH retrieval and SFTP reflect the professional workflow. File integrity and error-path exercises are shown as demonstration checks. Simplified, sanitized representation.</figcaption><details class="diagram-transcript"><summary>Text description</summary><ul><li>Device inventory to Python orchestration: Device list.</li><li>Python orchestration to Configuration retrieval: SSH.</li><li>Configuration retrieval to SFTP transfer: Configuration.</li><li>SFTP transfer to Backup storage: Transfer.</li><li>Backup storage to Validation and logging: Integrity and errors.</li></ul></details></figure></section>
-      <section><h2>Engineering Requirements and Constraints</h2><p>Capture configurations from a defined inventory with least-privilege access and secure transfers.</p></section>
-      <section><h2>Design Decisions</h2><p>Separate retrieval from delivery so a failed SFTP transfer can be distinguished from an SSH or command failure.</p></section>
-      <section><h2>Implementation</h2><p>Read the inventory, connect over SSH, retrieve the configuration, and transfer it to backup storage over SFTP.</p></section>
-      <section><h2>Technical Challenges and Troubleshooting</h2><p>Separate connection, retrieval, and transfer failures so each stage can be diagnosed independently.</p></section>
-      <section><h2>Security Considerations</h2><p>Use SSH and SFTP for transport and keep credential handling and production configurations out of public samples.</p></section>
-      <section><h2>Testing and Validation</h2><p>Validation should check that the expected devices have retrievable backup files and that failed runs can be identified.</p></section>
-      <section><h2>Results and Business Impact</h2><p>Reduced manual work and improved configuration recovery readiness for 76+ network devices.</p></section>
-      <section><h2>Technologies Used</h2><ul class="tech-badges" aria-label="Technologies"><li>Python</li><li>Paramiko</li><li>SSH</li><li>SFTP</li><li>Cisco</li><li>Automation</li></ul></section>
-      <section><h2>Lessons Learned</h2><p>Inventory accuracy and visible failure reporting are as important as script execution.</p></section>
+      <p class="case-highlight"><strong>Project highlight</strong> Repeatable configuration collection over SSH and SFTP</p>
+      <section><h2>Project Overview</h2><p>I developed Python automation to collect and transfer network device configurations for backup.</p></section>
+      <section><h2>Business Problem</h2><p>Manual configuration collection is time-consuming and can lead to inconsistent backup coverage.</p></section>
+      <section><h2>Objectives</h2><p>Automate repeatable configuration collection and secure transfer.</p></section>
+      <section><h2>Role and Responsibilities</h2><p>I used Python and Paramiko to automate interactions with network devices and SFTP transfer of configuration files. The workflow reduced reliance on repetitive manual collection and supported configuration recovery and administration.</p></section>
+      <section><h2>Technologies Used</h2><ul class="tech-badges" aria-label="Technologies"><li>Python</li><li>Paramiko</li><li>SSH</li><li>SFTP</li><li>Cisco</li></ul></section>
+      <section><h2>Outcomes and Lessons Learned</h2><p>The automation supported more consistent backup operations and demonstrated practical scripting for network administration.</p></section>
+      <section><h2>Technical Architecture</h2><figure class="architecture"><a class="diagram-full" href="../assets/diagrams/portfolio-automated-network-backups.svg"><img src="../assets/diagrams/portfolio-automated-network-backups.svg" width="560" height="358" alt="Automated Network Configuration Backups" loading="lazy" decoding="async"><span>Open full-size diagram</span></a><figcaption>Conceptual illustration of the project workflow.</figcaption><details class="diagram-transcript"><summary>Diagram text description</summary><ul><li>Device inventory to Python and Paramiko: Select devices.</li><li>Python and Paramiko to SSH configuration retrieval: Read configuration.</li><li>SSH configuration retrieval to SFTP backup destination: Transfer backup.</li></ul></details></figure></section>
       <section><h2>Supporting Evidence</h2><p>The reconstructed demonstration runs on simulated equipment, includes example output and tests, and is separate from the original professional implementation.</p><a class="button" href="../automation-demo/README.md">Read the demonstration guide</a> <a class="button" href="../automation-demo/backup.py">View Python source</a></section>
-      <nav class="case-navigation" aria-label="Project navigation"><a class="button" href="../index.html#all-projects">Back to All Projects</a>
+      <nav class="case-navigation" aria-label="Project navigation">
+        <a class="button" href="index.html">Back to All Projects</a>
         <a class="button" href="network-access-security.html">Previous Project</a>
         <a class="button" href="sais-care.html">Next Project</a>
-        <a class="button" href="automated-financial-reporting.html">Related Case Study</a>
         <a class="button" href="../Tatenda_McGregor_Mbinda_Resume.pdf" download>Download Résumé</a>
         <a class="button" href="../index.html#contact">Contact Me</a>
       </nav>
@@ -78,7 +72,7 @@
   <footer>
     <div class="wrap">
       <div><p>© <span id="year">2026</span> Tatenda McGregor Mbinda</p><p>IT Infrastructure | Networking | Cloud</p><a class="footer-page-views" href="https://hits.sh/tmmbinda.github.io/" hidden></a></div>
-      <div class="footer-links"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#certifications">Certifications</a><a href="https://linkedin.com/in/tmmbinda">LinkedIn</a><a href="https://github.com/tmmbinda">GitHub</a><a href="mailto:tmmbinda@gmail.com">Email</a><a href="../Tatenda_McGregor_Mbinda_Resume.pdf" download>Résumé</a></div>
+      <div class="footer-links"><a href="index.html">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#certifications">Certifications</a><a href="https://linkedin.com/in/tmmbinda">LinkedIn</a><a href="https://github.com/tmmbinda">GitHub</a><a href="mailto:tmmbinda@gmail.com">Email</a><a href="../Tatenda_McGregor_Mbinda_Resume.pdf" download>Résumé</a></div>
     </div>
   </footer>
   <script src="../project-navigation.js" defer></script>
